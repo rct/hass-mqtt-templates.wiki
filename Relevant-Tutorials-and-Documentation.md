@@ -8,5 +8,6 @@ A very good tutorial showing how to call Jinaj2 from Python to create config fil
 
 ### TL;DR - I just need an example
 
-Look at this [single file, self contained Python example](https://ttl255.com/jinja2-tutorial-part-1-introduction-and-variable-substitution/#var-sub-ex-python)
+To see how straightforward Jinja2 templating can be, look at this [single file, self contained Python example](https://ttl255.com/jinja2-tutorial-part-1-introduction-and-variable-substitution/#var-sub-ex-python). The template, the input data, and the code are in a single short Python script.
+
 
