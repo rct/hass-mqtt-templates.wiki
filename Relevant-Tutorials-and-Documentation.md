@@ -6,5 +6,5 @@ A few collected tutorials and documentation links that are related to this proje
 
 ## TL;DR - I just need an example
 
-Look at this (single file, self contained Python example)[https://ttl255.com/jinja2-tutorial-part-1-introduction-and-variable-substitution/#var-sub-ex-python]
+Look at this [single file, self contained Python example](https://ttl255.com/jinja2-tutorial-part-1-introduction-and-variable-substitution/#var-sub-ex-python)
 
